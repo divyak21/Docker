@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: java-poc-pod
+spec:
+  containers:
+    - name: java-poc
+      image: java-docker-poc:latest
+      imagePullPolicy: Never
+      ports:
+        - containerPort: 8080
